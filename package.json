@@ -5,6 +5,7 @@
   "description": "Portfolio-ready static analytics dashboard for alternative investment sales strategy.",
   "scripts": {
     "build": "node scripts/build-site.mjs",
+    "test": "node --test scripts/site-publisher.test.mjs",
     "lint": "node scripts/lint-site.mjs"
   },
   "keywords": [
